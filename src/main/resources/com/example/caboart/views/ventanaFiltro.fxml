@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="357.0" prefWidth="291.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.caboart.controladores.ventanaFiltro">
+   <children>
+      <Button fx:id="volver" layoutX="26.0" layoutY="14.0" mnemonicParsing="false" onAction="#VerVolver" text="VOLVER" />
+      <Button fx:id="inicio" layoutX="205.0" layoutY="91.0" mnemonicParsing="false" onAction="#Verinicio" text="INICIO " />
+      <Button fx:id="ventaDeObra" layoutX="120.0" layoutY="153.0" mnemonicParsing="false" onAction="#VerObras" prefHeight="26.0" prefWidth="170.0" text="VENTA DE OBRAS DE ARTE " />
+      <Button fx:id="Artistas" layoutX="188.0" layoutY="205.0" mnemonicParsing="false" onAction="#VerArtistas" text="ARTISTAS " />
+      <Button fx:id="escultura" layoutX="181.0" layoutY="264.0" mnemonicParsing="false" onAction="#Verescultura" text="ESCULTURAS" />
+      <ImageView fitHeight="150.0" fitWidth="98.0" layoutX="14.0" layoutY="91.0" pickOnBounds="true" preserveRatio="true" />
+      <Line endX="116.80001068115234" endY="6.10351571594947E-6" startX="116.80001068115234" startY="357.0000305175781" />
+   </children>
+</AnchorPane>

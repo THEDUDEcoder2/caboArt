@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="716.0" prefWidth="1154.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.caboart.controladores.pantallaInicio">
+   <children>
+      <Label layoutX="457.0" layoutY="79.0" text="caboArt" />
+      <Label layoutX="412.0" layoutY="481.0" text="¿quienes somos?" />
+      <Button fx:id="perfil" contentDisplay="GRAPHIC_ONLY" layoutX="762.0" layoutY="14.0" mnemonicParsing="false" onAction="#verPerfil" text="Button" />
+      <Button fx:id="carrito" contentDisplay="GRAPHIC_ONLY" layoutX="820.0" layoutY="14.0" mnemonicParsing="false" onAction="#verCarrito" text="Button" />
+      <Button fx:id="filtros" contentDisplay="GRAPHIC_ONLY" layoutX="883.0" layoutY="14.0" mnemonicParsing="false" onAction="#Verfiltros" text="Button" />
+      <TextField fx:id="buscarObras" layoutX="412.0" layoutY="27.0" />
+      <Button fx:id="arteGeneral" contentDisplay="GRAPHIC_ONLY" layoutX="69.0" layoutY="164.0" mnemonicParsing="false" onAction="#verArtegeneral" prefHeight="276.0" prefWidth="222.0" text="Button" />
+      <Button fx:id="escultura" contentDisplay="GRAPHIC_ONLY" layoutX="675.0" layoutY="164.0" mnemonicParsing="false" onAction="#verEscultura" prefHeight="276.0" prefWidth="222.0" text="Button" />
+      <ImageView fitHeight="71.0" fitWidth="122.0" layoutX="109.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true" />
+   </children>
+</AnchorPane>
